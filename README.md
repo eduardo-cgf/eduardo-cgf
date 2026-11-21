@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Eduardo 👋
 
-<!--
-**eduardo-cgf/eduardo-cgf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at the **Federal University of Goiás (UFG)**, based in Brazil.
 
-Here are some ideas to get you started:
+I'm interested in understanding how software works, building useful applications, and exploring different areas of computer science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring software development through personal projects and continuous learning.
+
+---
+
+### About Me
+
+- 🎓 Computer Engineering student at UFG
+- 💻 Exploring different areas of software development
+- 🌱 Currently improving my programming and software engineering skills
+- 🌐 Interested in collaborating with people from around the world
+
+---
+
+### Languages
+
+- C
+- Java
+- Python
+- Rust
+
+---
+
+### Projects
+
+*Projects will be added here as I build and document them.*
+
+---
+
+*Learning by building. Improving one project at a time.*
