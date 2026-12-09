@@ -1,34 +1,59 @@
-# Hi, I'm Eduardo 👋
+# Hi, I'm Eduardo! 👋
 
 I'm a Computer Engineering student at the **Federal University of Goiás (UFG)**, based in Brazil.
 
-I'm interested in understanding how software works, building useful applications, and exploring different areas of computer science.
+I'm passionate about software development, problem-solving, and understanding how technology works. I enjoy building applications, learning new technologies, and continuously improving my software engineering skills.
 
-Currently exploring software development through personal projects and continuous learning.
+Currently focused on developing practical projects and expanding my knowledge across different areas of software development.
 
 ---
 
 ### About Me
 
 - 🎓 Computer Engineering student at UFG
-- 💻 Exploring different areas of software development
-- 🌱 Currently improving my programming and software engineering skills
-- 🌐 Interested in collaborating with people from around the world
+- 💻 Interested in software development and engineering
+- 🌱 Continuously learning and improving my programming skills
+- 🌐 Open to collaborating on projects with people from around the world
 
 ---
 
 ### Languages
 
-- C
-- Java
+**Programming Languages**
 - Python
+- Java
+- C
 - Rust
 
 ---
 
-### Projects
+### Featured Project
 
-*Projects will be added here as I build and document them.*
+#### [Python Task Manager API](https://github.com/eduardo-cgf/python-task-manager-api)
+
+A full-stack task management application built to explore backend development, authentication, database management, and frontend integration.
+
+**Key features:**
+- User registration and JWT authentication
+- Password hashing with Argon2
+- Task CRUD operations
+- User-specific task management
+- Search, filtering, and pagination
+- PostgreSQL database with Alembic migrations
+- React + TypeScript frontend
+- Docker-based development environment
+- Automated tests with Pytest
+
+**Tech stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · React · TypeScript · Docker
+
+---
+
+### Currently Learning
+
+- Software architecture and clean code
+- Backend development and API design
+- Frontend development with React and TypeScript
+- Software engineering best practices
 
 ---
 
